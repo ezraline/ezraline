@@ -9,7 +9,7 @@ it will be put on there eventually
 
 
 
-★ ┆ intp t<br>
+★ ┆ intp t / he they <br>
 ⓘ made1vvvonder<br>
 <br>
 ## extra
