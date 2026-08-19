@@ -1,11 +1,11 @@
-## RECENTLY POSTED GIMMICKS ON STRAWPAGE !!!
+## 20.08.2026, MORE GIMMICKS POSTED !!!
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
 ‎ ✦︎ ♯ i go by Ezra but feel free to call me Peri; Periwinkle<br>
 
 ### SEND ME STUFF ON MY STRAWPAGE !!!!!!!<br>
-it will be put on there eventually
+it will be put on there eventually, I JUST GOT A REALLY CUTE CHIBI, GO CHECK IT OUT sjdhsjdhsj
 
 
 
