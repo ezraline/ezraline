@@ -1,4 +1,5 @@
-## 20.08.2026, MORE GIMMICKS POSTED !!!
+### 21.10.2026 notice !!!
+there's been a ton of people copying me, if i don't have my github linked, it is not me !!
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
