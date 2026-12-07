@@ -12,9 +12,9 @@ it will be put on there eventually, I JUST GOT A REALLY CUTE CHIBI, GO CHECK IT 
 
 
 ★ ┆ intp t / he they <br>
-ⓘ made1vvvonder<br>
+ⓘ made1vvvonder, die nasty<br>
 <br>
-## extra
+## [ pt ] extra
 to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc<br>
 however, i am working on my own visual novel. //no ai !!!
 
