@@ -1,6 +1,6 @@
 ### 07.12.2026 !!! XMAS SOON
-🡇 I HAVE A TREE, send me letters ૮₍ ´ ꒳ `₎ა write anything, just be respectful <br>
-https://colormytree.me/2026/01M989RDQ8W2VBKHTXSHPS4EMH
+🡇 I HAVE A (new) TREE, send me letters ૮₍ ´ ꒳ `₎ა write anything, just be respectful <br>
+https://colormytree.me/2026/01M98Y3YYD2DBW8D8WPZPDW0Z5
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
