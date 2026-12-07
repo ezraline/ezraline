@@ -1,6 +1,7 @@
 ### 07.12.2026 !!! XMAS SOON
-🡇 I HAVE A (new) TREE, send me letters ૮₍ ´ ꒳ `₎ა write anything, just be respectful <br>
+🡇 I HAVE A (new) TREE, send me letters ૮₍ ´ ꒳ `₎ა write anything, i'll see them on xmas - you don't need to log in! it can be anon <br>
 https://colormytree.me/2026/01M98Y3YYD2DBW8D8WPZPDW0Z5
+<sup><sub>i messed up the old one, but no worries! i will still see all the msgs there too</sub></sup><br>
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
