@@ -1,5 +1,6 @@
-### 21.10.2026 notice !!!
-there's been a ton of people copying me, if i don't have my github linked, it is not me !!
+### 07.12.2026 !!! XMAS SOON
+🡇 I HAVE A TREE, send me letters ૮₍ ´ ꒳ `₎ა write anything, just be respectful
+https://colormytree.me/2026/01M989RDQ8W2VBKHTXSHPS4EMH
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
@@ -15,7 +16,7 @@ it will be put on there eventually, I JUST GOT A REALLY CUTE CHIBI, GO CHECK IT 
 <br>
 ## extra
 to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc<br>
-however, i am working on my own visual novel.
+however, i am working on my own visual novel. //no ai !!!
 
 c+h friends + friends of friends <br>
 i've been here since the library update came out<br>
