@@ -25,7 +25,7 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 <sub>╋━ general .ᐣ</sub>
 ---
 
-<img width="300" src="https://github.com/user-attachments/assets/efa60201-ef5a-462d-8227-ffd73dbb9c71" align="left">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c1c44ec2-e9ae-4ec9-aea1-d0f9ecf8aef8" align="left">
 
 <br>
 • pls whisper if you want me to see your msg more easily, im not always on tab .ᐟ.ᐟ <br>
