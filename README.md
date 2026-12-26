@@ -27,9 +27,10 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 
 <img width="300" src="https://github.com/user-attachments/assets/efa60201-ef5a-462d-8227-ffd73dbb9c71" align="left">
 
-to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc <br> 
-<br>
-however, i am working on my own visual novel. // no ai !!!<br>
+⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
+ ✦︎ ♯ i go by Ezra but feel free to call me Peri;<br>
+ 
+<sub>*to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc* </sub> <br> 
 
 c+h friends + friends of friends . <br>
 i've been here since the library update came out<br>
