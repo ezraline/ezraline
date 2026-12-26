@@ -27,6 +27,7 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 
 <img width="300" src="https://github.com/user-attachments/assets/efa60201-ef5a-462d-8227-ffd73dbb9c71" align="left">
 
+<br>
 • pls whisper if you want me to see your msg more easily, im not always on tab .ᐟ.ᐟ <br>
 
 ⌇ yes some people call me peri; periwinkle <br>
