@@ -1,5 +1,6 @@
 ### 25.12.2026 !!!
 mery christmasu ૮₍ ´ ꒳ `₎ა n a happyh new year
+I HAVE AN ATABOOK NOW -->> https://ezraphoria.atabook.org/
 
 hello<br>
 ⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
