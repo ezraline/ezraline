@@ -18,7 +18,7 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 
 <br>
 
-<img width="636" height="310" alt="blur_edges" src="https://github.com/user-attachments/assets/bb09dbdc-1759-4c2c-86df-dadbe08e5be3" />
+<img width="636" alt="blur_edges" src="https://github.com/user-attachments/assets/bb09dbdc-1759-4c2c-86df-dadbe08e5be3" />
 
 </div>
 
