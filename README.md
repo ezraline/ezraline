@@ -27,10 +27,10 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 
 <img width="300" src="https://github.com/user-attachments/assets/efa60201-ef5a-462d-8227-ffd73dbb9c71" align="left">
 
-⤷ pls whisper if you want me to see your msg more easily, im not always on tab!!!<br>
- ✦︎ ♯ i go by Ezra but feel free to call me Peri;<br>
- 
-<sub>*to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc* </sub> <br> 
+• pls whisper if you want me to see your msg more easily, im not always on tab .ᐟ.ᐟ <br>
+
+⌇ yes some people call me peri; periwinkle <br>
+ ⤷ <sub>*to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc* </sub> <br> 
 
 c+h friends + friends of friends . <br>
 i've been here since the library update came out<br>
@@ -40,7 +40,8 @@ i occasionally update my skin, yes its still me as long as my github is linked
 
 <br clear="left">
 
->★ ┆ intp t / he they <br>
+> @ Ezra ⸝⸝ he/they
+>★ ┆ intp t <br>
 >ⓘ made1vvvonder, d1e nasty
 
 <div align="right">
