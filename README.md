@@ -14,7 +14,7 @@ mery christmasu ૮₍ ´ ꒳ `₎ა n a happyh new year
 <br>
 i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/2ae66497-4395-4fc1-a5ec-b0825dd51ad9" />
 <br>
-⤷ strawpage revamp coming soon
+⤷ [strawpage](https://ezraphoria.straw.page/) revamp coming soon
 
 <br>
 
