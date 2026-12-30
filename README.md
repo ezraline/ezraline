@@ -33,7 +33,7 @@ i have an [atabook](https://ezraphoria.atabook.org/) now !!! will happily reply 
 ⌇ yes some people call me peri; periwinkle <br>
  ⤷ <sub>*to clarify: Periwinkle is a character of [NomNomNami](https://nomnomnami.com/), not my oc* </sub> <br> 
 
-c+h friends + friends of friends . <br>
+**c+h friends + friends of friends .** <br>
 i've been here since the library update came out<br>
 yes i sometimes move. shocking and devastating i know im sorry 💔<br>
 gg if you do see that. esp outside the library<br>
